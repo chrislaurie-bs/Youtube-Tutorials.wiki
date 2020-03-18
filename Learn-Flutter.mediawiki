@@ -1,0 +1,3 @@
+This page contains links and discussions about what we have found good or bad.
+
+I like using the [[MediaWiki|theMediaWikiWay]] way of doing things.
